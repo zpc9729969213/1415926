@@ -1,5 +1,3 @@
-# 1415926
-<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
